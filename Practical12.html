@@ -1,0 +1,76 @@
+<!-- Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Selectors and Specificity</title>
+    
+    <!-- Internal CSS -->
+    <style>
+        /* 1. Element Selector (Lowest Specificity) */
+        p {
+            font-family: Arial, sans-serif;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        /* 2. Class Selector (Medium Specificity) */
+        .highlight {
+            background-color: #ffff99;
+            font-weight: bold;
+            padding: 5px;
+        }
+
+        /* 3. ID Selector (Highest Specificity) */
+        #main-heading {
+            color: #e74c3c;
+            text-align: center;
+            text-transform: uppercase;
+        }
+
+        /* 4. Attribute Selector */
+        input[type="email"] {
+            border: 2px solid #3498db;
+            padding: 5px;
+            border-radius: 4px;
+        }
+
+        /* 5. Combined Selector (Applies only to h3 inside class="card") */
+        .card h3 {
+            color: #2ecc71;
+            border-bottom: 2px solid #2ecc71;
+            padding-bottom: 5px;
+        }
+
+        /* 6. Inheritance Demo (Children inherit this text color) */
+        .inherit-box {
+            color: #8e44ad; /* Purple */
+            border: 1px solid #ccc;
+            padding: 15px;
+            background-color: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ID Selector applied here -->
+    <h1 id="main-heading">Student Profile</h1>
+
+    <!-- Combined Selector & Inheritance Demo -->
+    <div class="card inherit-box">
+        <h3>Personal Details</h3>
+        <!-- Element selector applies here, but text color is inherited from parent -->
+        <p>Name: Ashita</p>
+        <!-- Class selector overrides Element selector due to specificity -->
+        <p class="highlight">Course: B.Tech CSE</p>
+    </div>
+
+    <!-- Attribute Selector -->
+    <div class="card" style="margin-top: 20px;">
+        <h3>Contact Information</h3>
+        <p>Please enter your email address:</p>
+        <input type="email" placeholder="Enter email here">
+    </div>
+
+</body>
+</html>
