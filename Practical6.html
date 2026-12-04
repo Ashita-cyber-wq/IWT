@@ -1,0 +1,55 @@
+<!-- A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields,
+radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <h2>Student Registration Portal</h2>
+
+    <form action="#">
+        <!-- Text Field -->
+        <label for="fname">Full Name:</label><br>
+        <input type="text" id="fname" name="fname"><br><br>
+
+        <!-- Password Field -->
+        <label for="pass">Password:</label><br>
+        <input type="password" id="pass" name="pass"><br><br>
+
+        <!-- Radio Buttons -->
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br><br>
+
+        <!-- Checkboxes -->
+        <label>Hobbies:</label><br>
+        <input type="checkbox" id="coding" name="hobby" value="coding">
+        <label for="coding">Coding</label>
+        <input type="checkbox" id="sports" name="hobby" value="sports">
+        <label for="sports">Sports</label><br><br>
+
+        <!-- Dropdown List -->
+        <label for="course">Select Course:</label><br>
+        <select id="course" name="course">
+            <option value="btech">B.Tech</option>
+            <option value="bca">BCA</option>
+            <option value="mca">MCA</option>
+        </select><br><br>
+
+        <!-- Text Area -->
+        <label for="address">Address:</label><br>
+        <textarea id="address" name="address" rows="4" cols="30"></textarea><br><br>
+
+        <!-- Buttons -->
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear Form">
+    </form>
+
+</body>
+</html>
