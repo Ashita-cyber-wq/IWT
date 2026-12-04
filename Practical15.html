@@ -1,0 +1,106 @@
+<!--  A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive
+webpage using viewport units, relative units, breakpoints, and media queries.-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Viewport meta tag is essential for responsive design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive News Portal</title>
+    
+    <style>
+        /* Using Relative Units (rem, %) and Viewport Units (vw) */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 2rem; /* rem unit */
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 1rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Desktop Layout (Default) */
+        .main-content {
+            flex: 70%;
+            padding-right: 20px;
+        }
+
+        .sidebar {
+            flex: 30%;
+            background-color: #e9ecef;
+            padding: 1.5rem;
+            border-radius: 8px;
+        }
+
+        /* Breakpoint for Tablets (Max width 768px) */
+        @media screen and (max-width: 768px) {
+            .main-content {
+                flex: 100%;
+                padding-right: 0;
+                margin-bottom: 1rem;
+            }
+            .sidebar {
+                flex: 100%;
+            }
+        }
+
+        /* Breakpoint for Mobile Phones (Max width 480px) */
+        @media screen and (max-width: 480px) {
+            header {
+                padding: 1rem;
+            }
+            h1 {
+                font-size: 1.5rem;
+            }
+            .sidebar {
+                background-color: #d1ecf1; /* Changes color on mobile */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Daily Tech News</h1>
+    </header>
+
+    <div class="container">
+        <!-- Main Content Area -->
+        <div class="main-content">
+            <h2>Latest in Web Development</h2>
+            <p>Web technologies are evolving rapidly. HTML5 and CSS3 have completely changed how we build responsive and interactive websites. Modern developers use Flexbox and Grid to create complex layouts effortlessly.</p>
+            <br>
+            <p>Today, responsive design is not just an option, it is a necessity for every news portal and business website.</p>
+        </div>
+
+        <!-- Sidebar Area -->
+        <div class="sidebar">
+            <h3>Trending Topics</h3>
+            <ul>
+                <li>Top 10 CSS Frameworks</li>
+                <li>Learn JavaScript in 30 days</li>
+                <li>AI in Web Design</li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+</html>
