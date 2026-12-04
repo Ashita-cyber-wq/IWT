@@ -1,0 +1,75 @@
+<!-- Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, 
+and appropriate accessibility features to make the webpage usable by a wider range of users. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Accessible Student Portal</title>
+</head>
+<body>
+
+    <!-- Semantic Header -->
+    <header>
+        <h1>Accessible Student Portal</h1>
+    </header>
+
+    <!-- Keyboard-friendly Navigation -->
+    <nav aria-label="Main Navigation">
+        <ul>
+            <li><a href="#profile">Student Profile</a></li>
+            <li><a href="#courses">My Courses</a></li>
+            <li><a href="#contact">Contact Support</a></li>
+        </ul>
+    </nav>
+    <hr>
+
+    <main>
+        <!-- Section with Alternative Text for Image -->
+        <section id="profile">
+            <h2>Student Profile</h2>
+            <img src="https://www.chitkara.edu.in/overview/" alt="Student Profile Picture Placeholder" width="150" height="150">
+        </section>
+
+        <!-- Accessible Form Controls -->
+        <section id="contact">
+            <h2>Feedback Form</h2>
+            <p>Please fill out this form to submit your feedback.</p>
+
+            <form action="#">
+                <fieldset>
+                    <legend>Student Details</legend>
+                    
+                    <!-- Meaningful Label associated with ID -->
+                    <label for="studentName">Full Name:</label><br>
+                    <input type="text" id="studentName" name="studentName" required><br><br>
+
+                    <label for="studentEmail">Email Address:</label><br>
+                    <input type="email" id="studentEmail" name="studentEmail" required><br><br>
+                </fieldset>
+                
+                <br>
+
+                <fieldset>
+                    <legend>Your Message</legend>
+                    <!-- Accessible Text Area -->
+                    <label for="feedbackMsg">Message:</label><br>
+                    <textarea id="feedbackMsg" name="feedbackMsg" rows="4" cols="30" required></textarea><br><br>
+                </fieldset>
+                
+                <br>
+
+                <!-- Accessible Button with Title (hover par text aayega) -->
+                <button type="submit" title="Click here to submit your feedback">Submit Feedback</button>
+            </form>
+        </section>
+    </main>
+
+    <hr>
+
+    <!-- Semantic Footer -->
+    <footer>
+        <p>&copy; 2026 Accessible Student Portal.</p>
+    </footer>
+
+</body>
+</html>
