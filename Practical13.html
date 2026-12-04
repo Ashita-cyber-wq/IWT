@@ -1,0 +1,88 @@
+<!-- Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Box Model - Product Card</title>
+    
+    <style>
+        /* Page background */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f3;
+            padding: 50px;
+        }
+
+        /* CSS Box-Sizing & Box Model */
+        .product-card {
+            /* box-sizing: border-box ensures padding and border are included in the width/height */
+            box-sizing: border-box; 
+            
+            /* Dimensions */
+            width: 300px;
+            height: 400px;
+            
+            /* Margin (Space outside the border) */
+            margin: 0 auto; /* Centers the card */
+            
+            /* Padding (Space inside the border) */
+            padding: 20px;
+            
+            /* Border & Background */
+            border: 2px solid #333;
+            border-radius: 10px;
+            background-color: #ffffff;
+            
+            /* Text alignment and shadow */
+            text-align: center;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Styling for the product image placeholder */
+        .product-image {
+            width: 100px;
+            height: 100px;
+            background-color: #d1d8e0;
+            margin: 0 auto 15px auto;
+            border-radius: 50%;
+            line-height: 100px; /* Vertically centers text */
+            font-weight: bold;
+            color: #555;
+        }
+
+        /* Styling for the button */
+        .btn {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Product Card Container -->
+    <div class="product-card">
+        <!-- Image Area -->
+        <div class="product-image">Product</div>
+        
+        <!-- Content -->
+        <h2>Wireless Headphones</h2>
+        <p>High-quality sound with active noise cancellation and 20-hour battery life.</p>
+        
+        <h3 style="color: #27ae60;">Price: ₹1,999</h3>
+        
+        <!-- Button -->
+        <button class="btn">Buy Now</button>
+    </div>
+
+</body>
+</html>
