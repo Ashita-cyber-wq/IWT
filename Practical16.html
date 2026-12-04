@@ -1,0 +1,96 @@
+<!-- Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements
+::before and ::after to insert decorative or functional content without modifying HTML. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pseudo-classes and Pseudo-elements</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 40px;
+            background-color: #f9f9f9;
+        }
+
+        /* 1. Pseudo-class: :hover */
+        .btn {
+            padding: 10px 20px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        /* Jab mouse button par aayega toh color change hoga */
+        .btn:hover {
+            background-color: #c0392b; /* Turns Red on hover */
+        }
+
+        /* 2. Pseudo-element: ::first-letter */
+        .intro-text::first-letter {
+            font-size: 40px;
+            color: #e67e22;
+            font-weight: bold;
+            float: left;
+            margin-right: 5px;
+        }
+
+        /* 3. Pseudo-elements: ::before and ::after */
+        .quote-box {
+            font-size: 20px;
+            font-style: italic;
+            color: #333;
+            background-color: #fff;
+            padding: 20px 40px;
+            margin-top: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: relative;
+            width: 60%;
+        }
+
+        /* Adds a big opening quote without HTML */
+        .quote-box::before {
+            content: "“";
+            font-size: 60px;
+            color: #bdc3c7;
+            position: absolute;
+            left: 10px;
+            top: -10px;
+        }
+
+        /* Adds a big closing quote without HTML */
+        .quote-box::after {
+            content: "”";
+            font-size: 60px;
+            color: #bdc3c7;
+            position: absolute;
+            right: 10px;
+            bottom: -30px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Pseudo-classes & Pseudo-elements Demo</h2>
+
+    <!-- Hover Pseudo-class -->
+    <p>Hover over this button to see the pseudo-class in action:</p>
+    <button class="btn">Hover Me!</button>
+
+    <!-- First-letter Pseudo-element -->
+    <p class="intro-text" style="margin-top: 30px;">
+        This paragraph's first letter is much larger and orange because of the ::first-letter pseudo-element. The rest of the text remains normal.
+    </p>
+
+    <!-- Before/After Pseudo-elements -->
+    <div class="quote-box">
+        Web development is the art of turning ideas into reality using code. The quotes around this text are generated using CSS.
+    </div>
+
+</body>
+</html>
