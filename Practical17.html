@@ -1,0 +1,70 @@
+<!-- Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Transforms and Animations</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 40px;
+            text-align: center;
+        }
+
+        /* 1. Transitions & Transforms */
+        .card {
+            width: 200px;
+            height: 200px;
+            background-color: #3498db;
+            color: white;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin: 20px;
+            border-radius: 10px;
+            font-size: 20px;
+            cursor: pointer;
+            
+            /* Transition for smooth effect */
+            transition: transform 0.4s ease, background-color 0.4s ease;
+        }
+
+        /* Transform on hover (Scales up and rotates) */
+        .card:hover {
+            transform: scale(1.1) rotate(5deg);
+            background-color: #2980b9;
+        }
+
+        /* 2. Keyframe Animations */
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-40px); }
+        }
+
+        .ball {
+            width: 60px;
+            height: 60px;
+            background-color: #e74c3c;
+            border-radius: 50%;
+            margin: 80px auto;
+            /* Applying animation */
+            animation: bounce 1s infinite;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>CSS Transforms & Animations</h2>
+
+    <h3>1. Hover over the card to see Transition & Transform</h3>
+    <div class="card">
+        Hover Me
+    </div>
+
+    <h3>2. Keyframe Animation (Bouncing Ball)</h3>
+    <div class="ball"></div>
+
+</body>
+</html>
