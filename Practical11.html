@@ -1,0 +1,60 @@
+<!-- Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+ -->
+<!-- File 1: style.css: -->
+ /* External CSS */
+.external-text {
+    color: #9b59b6; /* Purple color */
+    font-size: 18px;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #f5eef8;
+    padding: 10px;
+    border-left: 4px solid #9b59b6;
+}
+
+<!--File 2: index.html :-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Styling Methods</title>
+    
+    <!-- 1. Link to External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- 2. Internal CSS -->
+    <style>
+        /* Element Selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            padding: 20px;
+        }
+
+        .internal-text {
+            color: #e74c3c; /* Red color */
+            font-size: 18px;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Styling Demonstration</h1>
+
+    <!-- 3. Inline CSS (Applied directly to the tag) -->
+    <p style="color: #2980b9; font-size: 20px; font-weight: bold;">
+        This paragraph is styled using INLINE CSS (Blue and Bold).
+    </p>
+
+    <!-- Internal CSS applied to class -->
+    <p class="internal-text">
+        This paragraph is styled using INTERNAL CSS (Red and Underlined).
+    </p>
+
+    <!-- External CSS applied to class -->
+    <p class="external-text">
+        This paragraph is styled using EXTERNAL CSS (Purple with left border).
+    </p>
+
+</body>
+</html>
