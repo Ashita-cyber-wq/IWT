@@ -1,0 +1,48 @@
+<!--  college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not
+working, and the webpage contains HTML and CSS errors. Identify and correct the errors u
+using Browser Developer Tools and validate the corrected HTML and CSS code.-->
+<!-- Part A: Incorrect / Buggy Code  : -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Error Page<title> <!-- Error 1: Title tag not closed properly -->
+    <style>
+        .box {
+            background-color: blue /* Error 2: Missing semicolon */
+            color: white;
+            padding: 10px
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>Welcome to College Website</h2> <!-- Error 3: Mismatched h1 and h2 tags -->
+        <a href="htps://www.google.com">Click Here</a> <!-- Error 4: Spelling mistake in 'https' -->
+        <p>This is a college image:</p>
+        <img src="college.jpg" alt="College Image> <!-- Error 5: Unclosed quote in alt attribute -->
+    </div>
+</body>
+</html>
+
+<!--Part B: Corrected Code:  -->
+          <!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Error Page</title> <!-- Fixed 1: Closed title tag -->
+    <style>
+        .box {
+            background-color: blue; /* Fixed 2: Added semicolon */
+            color: white;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>Welcome to College Website</h1> <!-- Fixed 3: Matched h1 tags -->
+        <a href="https://www.google.com">Click Here</a> <!-- Fixed 4: Corrected https spelling -->
+        <p>This is a college image:</p>
+        <img src="college.jpg" alt="College Image"> <!-- Fixed 5: Closed the quote -->
+    </div>
+</body>
+</html>
